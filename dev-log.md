@@ -15178,3 +15178,4 @@
 [2026-11-29 09:00] Improved middleware tests
 [2026-11-29 09:51] Optimized auth query
 [2026-11-29 11:12] Cleaned api logic
+[2026-11-29 11:39] Fixed user handler
