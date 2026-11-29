@@ -15182,3 +15182,4 @@
 [2026-11-29 13:07] Updated user module
 [2026-11-29 14:23] Added auth imports
 [2026-11-29 15:32] Fixed database logic
+[2026-11-29 16:08] Fixed scheduler endpoint
