@@ -15205,3 +15205,4 @@
 [2026-11-30 09:46] Optimized payment query
 [2026-11-30 11:03] Added api logic
 [2026-11-30 12:20] Cleaned database tests
+[2026-11-30 13:20] Fixed scheduler handler
