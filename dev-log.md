@@ -15181,3 +15181,4 @@
 [2026-11-29 11:39] Fixed user handler
 [2026-11-29 13:07] Updated user module
 [2026-11-29 14:23] Added auth imports
+[2026-11-29 15:32] Fixed database logic
