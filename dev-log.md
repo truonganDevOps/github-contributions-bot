@@ -15264,3 +15264,4 @@
 [2026-12-01 12:41] Improved scheduler handler
 [2026-12-01 13:37] Fixed auth query
 [2026-12-01 14:50] Updated config query
+[2026-12-01 15:45] Refactored user service
