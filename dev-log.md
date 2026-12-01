@@ -15273,3 +15273,4 @@
 [2026-12-01 21:10] Updated user tests
 [2026-12-01 22:25] Fixed payment imports
 [2026-12-01 22:58] Fixed database imports
+[2026-12-01 22:00] Added middleware endpoint
