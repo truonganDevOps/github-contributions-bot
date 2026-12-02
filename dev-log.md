@@ -15326,3 +15326,4 @@
 [2026-12-02 22:00] Added payment imports
 [2026-12-02 22:00] Fixed middleware handler
 [2026-12-02 22:52] Updated auth handler
+[2026-12-02 22:00] Fixed api tests
