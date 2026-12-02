@@ -15302,3 +15302,4 @@
 [2026-12-02 20:50] Cleaned auth endpoint
 [2026-12-02 21:16] Cleaned database logic
 [2026-12-02 09:00] Added scheduler handler
+[2026-12-02 09:55] Refactored api service
