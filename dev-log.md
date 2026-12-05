@@ -15419,3 +15419,4 @@
 [2026-12-06 14:18] Improved cache logic
 [2026-12-06 14:56] Fixed auth service
 [2026-12-06 16:21] Fixed scheduler imports
+[2026-12-06 16:56] Added user handler
