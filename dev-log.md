@@ -15410,3 +15410,4 @@
 [2026-12-06 08:12] Updated config imports
 [2026-12-06 08:41] Improved config imports
 [2026-12-06 09:13] Updated payment handler
+[2026-12-06 10:09] Improved user handler
