@@ -15457,3 +15457,4 @@
 [2026-12-06 22:59] Added user query
 [2026-12-07 00:12] Refactored payment handler
 [2026-12-07 00:51] Refactored api endpoint
+[2026-12-07 01:16] Updated api handler
