@@ -15557,3 +15557,4 @@
 [2026-12-09 10:42] Cleaned user service
 [2026-12-09 11:28] Improved config handler
 [2026-12-09 11:54] Optimized cache module
+[2026-12-09 13:21] Improved api query
