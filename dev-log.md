@@ -15619,3 +15619,4 @@
 [2026-12-10 22:34] Refactored config logic
 [2026-12-10 22:00] Updated cache tests
 [2026-12-10 22:35] Added config imports
+[2026-12-10 22:00] Improved user handler
