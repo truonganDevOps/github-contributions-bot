@@ -15696,3 +15696,4 @@
 [2026-12-12 22:22] Added cache logic
 [2026-12-12 22:00] Cleaned api tests
 [2026-12-12 22:44] Refactored user endpoint
+[2026-12-12 22:00] Cleaned auth endpoint
