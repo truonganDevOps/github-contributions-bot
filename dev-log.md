@@ -15700,3 +15700,4 @@
 [2026-12-12 22:00] Improved api query
 [2026-12-12 22:00] Cleaned cache imports
 [2026-12-12 22:00] Optimized cache logic
+[2026-12-12 22:47] Fixed api endpoint
