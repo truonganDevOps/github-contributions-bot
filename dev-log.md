@@ -15718,3 +15718,4 @@
 [2026-12-13 12:30] Cleaned logger imports
 [2026-12-13 12:58] Fixed database query
 [2026-12-13 13:39] Refactored payment query
+[2026-12-13 14:27] Improved payment tests
