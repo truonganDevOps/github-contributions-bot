@@ -15720,3 +15720,4 @@
 [2026-12-13 13:39] Refactored payment query
 [2026-12-13 14:27] Improved payment tests
 [2026-12-13 15:29] Refactored database handler
+[2026-12-13 16:18] Added user handler
