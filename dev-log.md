@@ -15751,3 +15751,4 @@
 [2026-12-14 14:36] Added user tests
 [2026-12-14 15:14] Cleaned config handler
 [2026-12-14 16:42] Improved api handler
+[2026-12-14 17:25] Optimized logger query
