@@ -15722,3 +15722,4 @@
 [2026-12-13 15:29] Refactored database handler
 [2026-12-13 16:18] Added user handler
 [2026-12-13 17:16] Refactored database logic
+[2026-12-13 18:17] Improved auth query
