@@ -15833,3 +15833,4 @@
 [2026-12-16 19:46] Fixed middleware imports
 [2026-12-16 09:00] Added middleware tests
 [2026-12-16 10:13] Fixed auth tests
+[2026-12-16 10:35] Updated middleware logic
