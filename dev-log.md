@@ -15847,3 +15847,4 @@
 [2026-12-16 19:41] Refactored user query
 [2026-12-16 20:41] Refactored config query
 [2026-12-16 21:34] Added scheduler handler
+[2026-12-16 22:46] Refactored scheduler endpoint
