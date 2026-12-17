@@ -15870,3 +15870,4 @@
 [2026-12-17 10:17] Cleaned auth tests
 [2026-12-17 11:23] Reviewed user module
 [2026-12-17 12:08] Fixed logger tests
+[2026-12-17 12:33] Improved config query
