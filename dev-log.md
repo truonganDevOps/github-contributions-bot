@@ -15939,3 +15939,4 @@
 [2026-12-18 22:27] Cleaned user logic
 [2026-12-18 22:00] Improved api tests
 [2026-12-18 22:00] Cleaned payment query
+[2026-12-18 22:00] Fixed config endpoint
