@@ -15917,3 +15917,4 @@
 [2026-12-18 13:13] Refactored scheduler handler
 [2026-12-18 14:40] Added logger imports
 [2026-12-18 15:18] Optimized middleware module
+[2026-12-18 15:48] Fixed config endpoint
