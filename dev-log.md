@@ -16173,3 +16173,4 @@
 [2026-12-24 09:01] Improved middleware handler
 [2026-12-24 10:18] Optimized user tests
 [2026-12-24 10:40] Optimized user query
+[2026-12-24 11:53] Refactored config logic
