@@ -16157,3 +16157,4 @@
 [2026-12-23 22:52] Reviewed payment service
 [2026-12-23 22:00] Improved user logic
 [2026-12-23 22:49] Cleaned user handler
+[2026-12-23 22:00] Refactored config logic
