@@ -16170,3 +16170,4 @@
 [2026-12-24 05:44] Cleaned auth endpoint
 [2026-12-24 07:13] Cleaned middleware endpoint
 [2026-12-24 07:38] Added scheduler endpoint
+[2026-12-24 09:01] Improved middleware handler
