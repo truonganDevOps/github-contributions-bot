@@ -16212,3 +16212,4 @@
 [2026-12-25 13:15] Added config service
 [2026-12-25 13:41] Improved payment imports
 [2026-12-25 15:00] Cleaned middleware handler
+[2026-12-25 16:25] Optimized api endpoint
